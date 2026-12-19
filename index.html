@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Notes Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Notes</h1>
+        <p>Organize your thoughts in one place</p>
+    </header>
+
+    <main class="container">
+        <section class="note-form">
+            <h2>Create a New Note</h2>
+
+            <input type="text" id="title" placeholder="Enter note title">
+
+            <textarea id="content" placeholder="Write your note here..."></textarea>
+
+            <button id="addBtn">Add Note</button>
+        </section>
+
+        <section class="notes-section">
+            <h2>My Saved Notes</h2>
+            <div id="notesList"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
